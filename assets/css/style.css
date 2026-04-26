@@ -1,0 +1,12 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f4; }
+.container { width: 90%; margin: 20px auto; background: white; padding: 20px; border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+th { background-color: #f8f9fa; }
+
+/* Couleurs des boutons comme sur ton image */
+.btn { padding: 8px 12px; border-radius: 4px; text-decoration: none; color: white; font-size: 14px; }
+.btn-details { background-color: #007bff; } /* Bleu */
+.btn-update { background-color: #28a745; }  /* Vert */
+.btn-delete { background-color: #dc3545; }  /* Rouge */
+.btn-add { background-color: #6c757d; margin-bottom: 10px; display: inline-block; }
